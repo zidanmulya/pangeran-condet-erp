@@ -1,0 +1,1 @@
+document.addEventListener('input',e=>{if(e.target.matches('.qty')){const max=parseInt(e.target.max||999,10);if(parseInt(e.target.value,10)>max)e.target.value=max;if(parseInt(e.target.value,10)<0)e.target.value=0;}});
